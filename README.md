@@ -22,4 +22,5 @@ The main goal of this project is to have the machine determine what object is wh
 9. Add any finishing touches to make the file export nicely into GitHub
 10. Lastly, export the file to GitHub by clicking the commit button, all done on VS code
 
-[View a video explanation here](video link)
+## Video Link Here
+https://youtu.be/B4QBurYm5Lc?si=Z7gMFQmJR8VB91BE
